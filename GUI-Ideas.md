@@ -20,6 +20,10 @@ Recording
 Warnings box
 - At the bottom to tell you YOUR CODE IS BROKE BRO
 
+Other Widgets
+- Gyro yaw and attitude indicator like QGroundControl?
+- Depth readout?
+
 Testing
 - Debug mode activated by command line argument
 - Open up a folder of images, be able to apply some function, test to all images and visualize output
