@@ -1,6 +1,7 @@
 Aesthetics
 - Dark theme
 - Logo
+
 Camera Streaming
 - Thicc rectangle taking up most of the screen
 - Support multiple streams
