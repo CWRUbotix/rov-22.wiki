@@ -1,0 +1,24 @@
+Aesthetics
+- Dark theme
+- Logo
+Camera Streaming
+- Thicc rectangle taking up most of the screen
+- Support multiple streams
+- Different layouts - One big stream, multiple small streams
+- Simulate camera streams - Allow user to select video files
+- Keyboard shortcuts for switching camera streams
+- Icon for camera connectivity
+
+Timer
+- For tracking how much time we have left
+
+Recording
+- Record button for recording the camera stream
+- And screenshot button for instagram photos
+
+Warnings box
+- At the bottom to tell you YOUR CODE IS BROKE BRO
+
+Testing
+- Debug mode activated by command line argument
+- Open up a folder of images, be able to apply some function, test to all images and visualize output
