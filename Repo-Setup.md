@@ -1,5 +1,5 @@
 # Clone the Repository
-Navigate to a directory you want to keep your repository in. Run `git clone --recursive git@github.com:CWRUbotixROV/rov-vision-22.git`.
+Navigate to a directory you want to keep your repository in. Run `git clone git@github.com:CWRUbotixROV/rov-vision-22.git`.
 
 # Install Virtualenvwrapper
 ### Windows:
@@ -24,4 +24,15 @@ Make sure the rov environment is activated first. Then run `pip install -r requi
 
 We also need to add the path to our vision code: `add2virtualenv <path to git repo>/rov-vision-22`
 
+# Clone the data repo
+## Install git lfs
+### Linux
+`sudo apt-get install git-lfs`
 
+`git lfs install`
+### Windows/Mac
+Follow instructions here: https://git-lfs.github.com/
+
+Run `git lfs install`
+## Clone data
+Navigate to the parent folder of `rov-vision-22`. Run `git clone git@github.com:CWRUbotixROV/data.git`
