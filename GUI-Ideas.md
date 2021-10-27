@@ -27,3 +27,25 @@ Other Widgets
 Testing
 - Debug mode activated by command line argument
 - Open up a folder of images, be able to apply some function, test to all images and visualize output
+
+Architecture
+
+class VideoThread
+	video sources list
+	signal: sends a frame object
+
+class Frame
+	image: cv image
+	camera index (0, 1, etc.)
+
+class VideoWidget
+        camera index
+
+class VideoArea
+@pyqtslot
+def set_image_func()
+
+@ GUI_filter ← adds to a dropdown menu
+def processing(image)
+
+Load video file button
