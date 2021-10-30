@@ -45,7 +45,7 @@ class VideoArea<br>
 - `@pyqtslot` <br>
 `def set_image_func()`
 
-- `@ GUI_filter ← adds to a dropdown menu` <br>
+- `@ GUI_filter  # adds to a dropdown menu` <br>
 `def processing(image)`
 
 Load video file button
