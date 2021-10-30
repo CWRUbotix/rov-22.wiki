@@ -31,21 +31,21 @@ Testing
 Architecture
 
 class VideoThread
-	video sources list
-	signal: sends a frame object
+- video sources list
+- signal: sends a frame object
 
 class Frame
-	image: cv image
-	camera index (0, 1, etc.)
+- image: cv image
+- camera index (0, 1, etc.)
 
 class VideoWidget
-        camera index
+- camera index
 
 class VideoArea
-@pyqtslot
-def set_image_func()
+`@pyqtslot`
+`def set_image_func()`
 
-@ GUI_filter ← adds to a dropdown menu
-def processing(image)
+`@ GUI_filter ← adds to a dropdown menu`
+`def processing(image)`
 
 Load video file button
