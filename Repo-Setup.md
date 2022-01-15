@@ -6,7 +6,7 @@ Navigate to a directory you want to keep your repository in. Run `git clone git@
 Run `pip install virtualenvwrapper-win`
 
 ### Linux/Mac:
-Run `pip install virtualenvwrapper`. Then follow the instructions under the section "Shell Startup File" found here: https://virtualenvwrapper.readthedocs.io/en/latest/install.html#shell-startup-file
+Run `sudo pip3 install virtualenvwrapper`. Then follow the instructions under the section "Shell Startup File" found here: https://virtualenvwrapper.readthedocs.io/en/latest/install.html#shell-startup-file. If you get an error, you may also need to add `export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3` before the `source /usr/local/bin/virtualenvwrapper.sh` line in `~./bashrc`.
 
 # Create a new environment
 Run `mkvirtualenv rov`
