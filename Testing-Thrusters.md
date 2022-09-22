@@ -8,10 +8,13 @@ Zap robot
 ### Zoom zoom motors spin
 Run
 ```
-cd rov/rov-vision-22
+cd ~/rov/rov-vision-22
 ```
 ```
-run_gui.py --cameras test-streams.json
+workon rov
+```
+```
+python3 run_gui.py --cameras test-streams.json
 ```
 
 The GUI should open. Press `Arm` and then control the ROV with the keyboard.
@@ -29,4 +32,4 @@ You should be prompted to login. Username: `pi`, password: `raspberry`.
 
 If you have a good connection, you should successfully log in.
 
-To get out of your ssh and do things on the competition laptop (e.g. run the GUI): `ctrl`+`c` might work, otherwise just close the terminal and open another.
+To get out of your ssh and do things on the competition laptop (e.g. run the GUI): `ctrl`+`D`
