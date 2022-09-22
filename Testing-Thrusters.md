@@ -22,7 +22,7 @@ The GUI should open. Press `Arm` and then control the ROV with the keyboard (WAS
 ### Check ethernet connection (if things break)
 On the competition laptop, open terminal (`ctrl`+`alt`+`t`) and run
 ```
-. pi_ip.sh
+. ~/pi_ip.sh
 ```
 or if that doesn't work for some reason
 ```
