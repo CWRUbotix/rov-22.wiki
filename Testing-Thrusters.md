@@ -17,7 +17,7 @@ workon rov
 python3 run_gui.py --cameras test-streams.json
 ```
 
-The GUI should open. Press `Arm` and then control the ROV with the keyboard.
+The GUI should open. Press `Arm` and then control the ROV with the keyboard (WASD+LShift+LCtrl I think).
 
 ### Check ethernet connection (if things break)
 On the competition laptop, open terminal (`ctrl`+`alt`+`t`) and run
