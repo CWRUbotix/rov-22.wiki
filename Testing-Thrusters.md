@@ -6,6 +6,7 @@ Hook ethernet up to the competition laptop
 Zap robot
 
 ### Zoom zoom motors spin
+On the competition laptop, open terminal (`ctrl`+`alt`+`t`).
 #### Automatic
 Run
 ```
@@ -29,7 +30,7 @@ python3 run_gui.py -c test-streams.json
 The GUI should open. Press `Arm` and then control the ROV with the keyboard (WASD+LShift+LCtrl I think).
 
 ### Check ethernet connection (if things break)
-On the competition laptop, open terminal (`ctrl`+`alt`+`t`) and run
+Run
 ```
 . ~/pi-ssh.sh
 ```
